@@ -1,0 +1,18 @@
+{
+  "name": "Копейка — учёт расходов",
+  "short_name": "Копейка",
+  "description": "Бесплатный учёт расходов и доходов: счета, бюджеты, отчёты, регулярные платежи и долги. Работает без интернета.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ru",
+  "dir": "ltr",
+  "background_color": "#0b5d55",
+  "theme_color": "#0b5d55",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
