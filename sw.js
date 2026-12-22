@@ -1,6 +1,6 @@
 // Работа без интернета. При установке складываем в кэш все файлы приложения и дальше отдаём только оттуда.
 // При каждой публикации меняйте VERSION: иначе браузер не узнает, что вышла новая версия.
-const VERSION = '9c7ac3a3d8';
+const VERSION = '297734dee1';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 const HOME = new URL('./', self.location).href;            // папка приложения
